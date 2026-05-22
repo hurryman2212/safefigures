@@ -1,0 +1,10 @@
+*
+!/.gitignore
+
+!/LICENSE
+!/pyproject.toml
+!/README.md
+
+!/src/
+!/src/**/
+!/src/**/*.py
